@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="晚安 Goodnightan 的个人主页 — 保持好奇，持续折腾。快捷入口、技能与项目。" />
+  <meta name="theme-color" content="#0e1118" />
+  <title>晚安 · Goodnightan</title>
+
+  <!-- 开源艺术字（本地子集）：马善政毛笔 / 站酷庆科黄油体 / 站酷快乐体 / 霞鹜文楷 -->
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 柔和渐变光斑 -->
+  <div class="blobs" aria-hidden="true">
+    <span class="blob blob--1"></span>
+    <span class="blob blob--2"></span>
+    <span class="blob blob--3"></span>
+  </div>
+
+  <div class="page">
+    <!-- 头像 + Remotion 标题动画 -->
+    <header class="hero reveal">
+      <div class="hero__avatar-wrap">
+        <img
+          class="hero__avatar"
+          src="https://blog.goodnightan.com/assets/images/avatar.webp"
+          alt="晚安的头像"
+          width="112"
+          height="112"
+          loading="eager"
+        />
+      </div>
+
+      <!-- Remotion Player 挂载点 -->
+      <div id="intro-root"></div>
+
+      <div class="hero__social">
+        <a href="https://github.com/nulijiazaizhong" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+        </a>
+        <a href="https://space.bilibili.com/525984002" target="_blank" rel="noopener" aria-label="Bilibili" title="Bilibili">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.8 2.5 15.5 5H19a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3.5L6.2 2.5 8.4 1 12 4.5 15.6 1l2.2 1.5zM7 9v2h2V9H7zm8 0v2h2V9h-2zM7 13v2h2v-2H7zm8 0v2h2v-2h-2z"/></svg>
+        </a>
+        <a href="https://blog.goodnightan.com" target="_blank" rel="noopener" aria-label="博客" title="博客">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </a>
+        <a href="mailto:goodnight@goodnightan.email" aria-label="邮箱" title="邮箱">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- 快捷入口 -->
+    <nav class="links reveal" aria-label="快捷入口">
+      <a class="link-card" href="https://blog.goodnightan.com" target="_blank" rel="noopener">
+        <span class="link-card__icon link-card__icon--home">🏠</span>
+        <span class="link-card__body">
+          <strong>晚安の静谧小屋</strong>
+          <em>博客主页 · 学习笔记与项目分享</em>
+        </span>
+        <span class="link-card__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="https://github.com/nulijiazaizhong" target="_blank" rel="noopener">
+        <span class="link-card__icon link-card__icon--gh">🐙</span>
+        <span class="link-card__body">
+          <strong>GitHub</strong>
+          <em>@nulijiazaizhong · 开源与折腾记录</em>
+        </span>
+        <span class="link-card__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="https://space.bilibili.com/525984002" target="_blank" rel="noopener">
+        <span class="link-card__icon link-card__icon--bili">📺</span>
+        <span class="link-card__body">
+          <strong>Bilibili</strong>
+          <em>GoodNight An 晚安</em>
+        </span>
+        <span class="link-card__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="https://yean.team" target="_blank" rel="noopener">
+        <span class="link-card__icon link-card__icon--team">✨</span>
+        <span class="link-card__body">
+          <strong>yean.team</strong>
+          <em>团队站点</em>
+        </span>
+        <span class="link-card__arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link-card" href="mailto:goodnight@goodnightan.email">
+        <span class="link-card__icon link-card__icon--mail">📬</span>
+        <span class="link-card__body">
+          <strong>邮件联系</strong>
+          <em>goodnight@goodnightan.email</em>
+        </span>
+        <span class="link-card__arrow" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+
+    <!-- 关于 + 技能 -->
+    <section class="panel reveal" id="about">
+      <h2 class="panel__title">关于我</h2>
+      <ul class="about">
+        <li><span>网名</span>晚安（Goodnightan / GoodNight_An）</li>
+        <li><span>身份</span>在学习路上慢慢爬行的萌新</li>
+        <li><span>坐标</span>上海 · UTC+8</li>
+        <li><span>兴趣</span>编程、折腾有趣的项目、看番、打游戏</li>
+      </ul>
+      <blockquote class="about__quote">
+        我相信「慢慢来，比较快」。每一行代码、每一篇笔记，都是在为未来的自己铺路。
+      </blockquote>
+    </section>
+
+    <section class="panel reveal" id="skills">
+      <h2 class="panel__title">技能点</h2>
+      <p class="panel__sub">啥都会一点，但都不精通 —— 正在慢慢变强的鼠鼠</p>
+      <div class="skills">
+        <div class="skills__row">
+          <span class="skills__label">开发</span>
+          <div class="skills__tags">
+            <span>TypeScript</span><span>JavaScript</span><span>Python</span>
+            <span>C++17/20</span><span>C# / .NET</span>
+          </div>
+        </div>
+        <div class="skills__row">
+          <span class="skills__label">Web</span>
+          <div class="skills__tags">
+            <span>Astro</span><span>Svelte</span><span>Vue</span>
+            <span>Tailwind CSS</span><span>Node.js</span>
+          </div>
+        </div>
+        <div class="skills__row">
+          <span class="skills__label">机器人</span>
+          <div class="skills__tags">
+            <span>Discord.py</span><span>Kook.py</span><span>AstrBot</span><span>NapCat</span>
+          </div>
+        </div>
+        <div class="skills__row">
+          <span class="skills__label">工具</span>
+          <div class="skills__tags">
+            <span>Git</span><span>Docker</span><span>Linux</span><span>CMake</span>
+          </div>
+        </div>
+        <div class="skills__row">
+          <span class="skills__label">3D</span>
+          <div class="skills__tags">
+            <span>Blender</span><span>3ds Max</span><span>Maya</span>
+            <span>Unreal Engine</span><span>Substance</span><span>Photoshop</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 项目速览 -->
+    <section class="panel reveal" id="projects">
+      <h2 class="panel__title">项目速览</h2>
+      <div class="projects">
+        <a class="project" href="https://github.com/nulijiazaizhong/Shirone-goodnightan" target="_blank" rel="noopener">
+          <div class="project__top">
+            <strong>博客开源主题</strong>
+            <span class="badge badge--live">已发布</span>
+          </div>
+          <p>Astro 现代化博客主题 · 多语言 / 暗色 / 响应式</p>
+        </a>
+        <a class="project" href="https://github.com/nulijiazaizhong/Discord-Kook-relay" target="_blank" rel="noopener">
+          <div class="project__top">
+            <strong>Discord Sync Kook</strong>
+            <span class="badge badge--live">已发布</span>
+          </div>
+          <p>Discord 消息同步至 KOOK · 多格式与媒体</p>
+        </a>
+        <a class="project" href="https://github.com/nulijiazaizhong" target="_blank" rel="noopener">
+          <div class="project__top">
+            <strong>Komari 插件系列</strong>
+            <span class="badge badge--live">已发布</span>
+          </div>
+          <p>AstrBot / NapCat 服务器状态查询插件</p>
+        </a>
+        <a class="project" href="https://github.com/nulijiazaizhong" target="_blank" rel="noopener">
+          <div class="project__top">
+            <strong>Stellar Homepage</strong>
+            <span class="badge badge--wip">构建中</span>
+          </div>
+          <p>简洁高效的 Astro 个人站点模板</p>
+        </a>
+        <a class="project" href="https://github.com/nulijiazaizhong" target="_blank" rel="noopener">
+          <div class="project__top">
+            <strong>Satisfactory 物流平台</strong>
+            <span class="badge badge--wip">构建中</span>
+          </div>
+          <p>生产线计算器与工厂布局规划</p>
+        </a>
+        <a class="project" href="https://github.com/nulijiazaizhong/TruckersMP-VTC-Open-Platform-Server" target="_blank" rel="noopener">
+          <div class="project__top">
+            <strong>ETS2 VTC 开源</strong>
+            <span class="badge badge--explore">探索中</span>
+          </div>
+          <p>TruckersMP VTC 管理开源项目</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer reveal">
+      <p class="footer__quote">愿你在这里，能找到一点点安静的时光。</p>
+      <p class="footer__meta">
+        © <span id="year"></span> 晚安 Goodnightan · CC BY-NC-SA 4.0
+      </p>
+      <p class="footer__thanks">
+        保持好奇，持续折腾 · 感谢
+        <a href="https://github.com/LyraVoid/Shirone" target="_blank" rel="noopener">Shirone</a>
+        与
+        <a href="https://astro.build" target="_blank" rel="noopener">Astro</a>
+      </p>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
