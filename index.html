@@ -3,120 +3,168 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="晚安 Goodnightan 的个人主页 — 保持好奇，持续折腾。快捷入口、技能与项目。" />
-  <meta name="theme-color" content="#0e1118" />
-  <title>晚安 · Goodnightan</title>
+  <meta name="description" content="晚安的个人主页：学习笔记博客、开源项目与视频频道入口。保持好奇，持续折腾。" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="color-scheme" content="dark" />
+  <title>晚安 Goodnightan · 个人主页与开源项目</title>
 
-  <!-- 开源艺术字（本地子集）：马善政毛笔 / 站酷庆科黄油体 / 站酷快乐体 / 霞鹜文楷 -->
-  <link rel="stylesheet" href="fonts/fonts.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="晚安 Goodnightan · 个人主页与开源项目" />
+  <meta property="og:description" content="晚安的个人主页：学习笔记博客、开源项目与视频频道入口。保持好奇，持续折腾。" />
+  <meta property="og:image" content="https://blog.goodnightan.com/assets/images/avatar.webp" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="晚安 Goodnightan · 个人主页与开源项目" />
+  <meta name="twitter:description" content="晚安的个人主页：学习笔记博客、开源项目与视频频道入口。" />
+
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <!-- 柔和渐变光斑 -->
-  <div class="blobs" aria-hidden="true">
-    <span class="blob blob--1"></span>
-    <span class="blob blob--2"></span>
-    <span class="blob blob--3"></span>
+  <div class="stars" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- Floating nav -->
+  <div class="nav-wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="nav__brand" href="./" aria-current="page">
+        <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></svg>
+        晚安
+      </a>
+      <ul class="nav__links">
+        <li><a href="#about">关于</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#projects">项目</a></li>
+      </ul>
+      <a class="btn btn--primary btn--sm nav__cta" href="https://blog.goodnightan.com" target="_blank" rel="noopener">阅读博客</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
+        <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </nav>
+    <div class="nav__panel" id="mobile-menu">
+      <a href="#about">关于</a>
+      <a href="#skills">技能</a>
+      <a href="#projects">项目</a>
+      <a class="btn btn--primary" href="https://blog.goodnightan.com" target="_blank" rel="noopener">阅读博客</a>
+    </div>
   </div>
 
-  <div class="page">
-    <!-- 头像 + Remotion 标题动画 -->
-    <header class="hero reveal">
-      <div class="hero__avatar-wrap">
-        <img
-          class="hero__avatar"
-          src="https://blog.goodnightan.com/assets/images/avatar.webp"
-          alt="晚安的头像"
-          width="112"
-          height="112"
-          loading="eager"
-        />
+  <main id="main" class="page">
+    <!-- Hero -->
+    <header class="hero">
+      <img
+        class="hero__avatar reveal reveal--hero"
+        data-delay="0"
+        src="https://blog.goodnightan.com/assets/images/avatar.webp"
+        alt="晚安的头像"
+        width="96"
+        height="96"
+        loading="eager"
+      />
+
+      <h1 class="hero__title">晚安 Goodnightan 的个人主页</h1>
+
+      <!-- Remotion Player mount point -->
+      <div id="intro-root" class="reveal reveal--hero" data-delay="80"></div>
+
+      <p class="hero__sub reveal reveal--hero" data-delay="200">
+        个人主页与作品集：博客笔记、开源项目和视频频道，一处直达。
+      </p>
+
+      <div class="hero__actions reveal reveal--hero" data-delay="320">
+        <a class="btn btn--primary" href="https://blog.goodnightan.com" target="_blank" rel="noopener">
+          阅读博客
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#projects">浏览项目</a>
       </div>
 
-      <!-- Remotion Player 挂载点 -->
-      <div id="intro-root"></div>
+      <p class="hero__proof reveal reveal--hero" data-delay="420">
+        3 个已发布 2 个持续更新中的开源项目 · 坐标上海/江苏 UTC+8
+      </p>
 
-      <div class="hero__social">
+      <div class="hero__social reveal reveal--hero" data-delay="500">
         <a href="https://github.com/nulijiazaizhong" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z"/></svg>
         </a>
         <a href="https://space.bilibili.com/525984002" target="_blank" rel="noopener" aria-label="Bilibili" title="Bilibili">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.8 2.5 15.5 5H19a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3.5L6.2 2.5 8.4 1 12 4.5 15.6 1l2.2 1.5zM7 9v2h2V9H7zm8 0v2h2V9h-2zM7 13v2h2v-2H7zm8 0v2h2v-2h-2z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 2.5 15.5 5H19a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3.5L6.2 2.5 8.4 1 12 4.5 15.6 1l2.2 1.5zM7 9v2h2V9H7zm8 0v2h2V9h-2zM7 13v2h2v-2H7zm8 0v2h2v-2h-2z"/></svg>
         </a>
         <a href="https://blog.goodnightan.com" target="_blank" rel="noopener" aria-label="博客" title="博客">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM184,96a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h96A8,8,0,0,1,184,96Zm0,32a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h96A8,8,0,0,1,184,128Zm0,32a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h96A8,8,0,0,1,184,160Z"/></svg>
         </a>
         <a href="mailto:goodnight@goodnightan.email" aria-label="邮箱" title="邮箱">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+          <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg>
         </a>
       </div>
     </header>
 
-    <!-- 快捷入口 -->
-    <nav class="links reveal" aria-label="快捷入口">
-      <a class="link-card" href="https://blog.goodnightan.com" target="_blank" rel="noopener">
-        <span class="link-card__icon link-card__icon--home">🏠</span>
-        <span class="link-card__body">
-          <strong>晚安の静谧小屋</strong>
-          <em>博客主页 · 学习笔记与项目分享</em>
-        </span>
-        <span class="link-card__arrow" aria-hidden="true">↗</span>
-      </a>
+    <!-- Entries -->
+    <section class="section reveal" id="entries" aria-labelledby="entries-title">
+      <h2 class="section__title" id="entries-title">从这里开始</h2>
+      <p class="section__sub">五个入口，都是我平时待的地方。</p>
+      <div class="entries">
+        <a class="entry" href="https://blog.goodnightan.com" target="_blank" rel="noopener">
+          <svg class="entry__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M219.31,108.68l-80-80a16,16,0,0,0-22.62,0l-80,80A15.87,15.87,0,0,0,32,120v96a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V160h32v56a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V120A15.87,15.87,0,0,0,219.31,108.68ZM208,208H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48V120l80-80,80,80Z"/></svg>
+          <span class="entry__body">
+            <strong>读笔记</strong>
+            <span class="entry__desc">晚安の静谧小屋 · 学习笔记、踩坑记录和项目复盘</span>
+          </span>
+          <svg class="entry__arrow" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+        </a>
+        <a class="entry" href="https://github.com/nulijiazaizhong" target="_blank" rel="noopener">
+          <svg class="entry__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z"/></svg>
+          <span class="entry__body">
+            <strong>看代码</strong>
+            <span class="entry__desc">@nulijiazaizhong · 开源项目与折腾记录，许可证写在各自仓库</span>
+          </span>
+          <svg class="entry__arrow" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+        </a>
+        <a class="entry" href="https://space.bilibili.com/525984002" target="_blank" rel="noopener">
+          <svg class="entry__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,64H147.31l34.35-34.34a8,8,0,1,0-11.32-11.32L128,60.69,85.66,18.34A8,8,0,0,0,74.34,29.66L108.69,64H40A16,16,0,0,0,24,80V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V80A16,16,0,0,0,216,64ZM40,80H144V200H40ZM216,200H160V80h56V200Zm-16-84a12,12,0,1,1-12-12A12,12,0,0,1,200,116Zm0,48a12,12,0,1,1-12-12A12,12,0,0,1,200,164Z"/></svg>
+          <span class="entry__body">
+            <strong>刷视频</strong>
+            <span class="entry__desc">GoodNight An 晚安 · 折腾日常与分享</span>
+          </span>
+          <svg class="entry__arrow" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+        </a>
+        <a class="entry" href="https://yean.team" target="_blank" rel="noopener">
+          <svg class="entry__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1-7.37-4.89,8,8,0,0,1,0-6.22A8,8,0,0,1,192,112a24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.84,8,57,57,0,0,0-98.16,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z"/></svg>
+          <span class="entry__body">
+            <strong>打游戏</strong>
+            <span class="entry__desc">夜安运输 · 我的 TruckersMP 车队</span>
+          </span>
+          <svg class="entry__arrow" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+        </a>
+        <a class="entry" href="mailto:goodnight@goodnightan.email">
+          <svg class="entry__icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg>
+          <span class="entry__body">
+            <strong>发邮件</strong>
+            <span class="entry__desc">goodnight@goodnightan.email · 一般几天内回复</span>
+          </span>
+          <svg class="entry__arrow" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+        </a>
+      </div>
+    </section>
 
-      <a class="link-card" href="https://github.com/nulijiazaizhong" target="_blank" rel="noopener">
-        <span class="link-card__icon link-card__icon--gh">🐙</span>
-        <span class="link-card__body">
-          <strong>GitHub</strong>
-          <em>@nulijiazaizhong · 开源与折腾记录</em>
-        </span>
-        <span class="link-card__arrow" aria-hidden="true">↗</span>
-      </a>
-
-      <a class="link-card" href="https://space.bilibili.com/525984002" target="_blank" rel="noopener">
-        <span class="link-card__icon link-card__icon--bili">📺</span>
-        <span class="link-card__body">
-          <strong>Bilibili</strong>
-          <em>GoodNight An 晚安</em>
-        </span>
-        <span class="link-card__arrow" aria-hidden="true">↗</span>
-      </a>
-
-      <a class="link-card" href="https://yean.team" target="_blank" rel="noopener">
-        <span class="link-card__icon link-card__icon--team">✨</span>
-        <span class="link-card__body">
-          <strong>yean.team</strong>
-          <em>团队站点</em>
-        </span>
-        <span class="link-card__arrow" aria-hidden="true">↗</span>
-      </a>
-
-      <a class="link-card" href="mailto:goodnight@goodnightan.email">
-        <span class="link-card__icon link-card__icon--mail">📬</span>
-        <span class="link-card__body">
-          <strong>邮件联系</strong>
-          <em>goodnight@goodnightan.email</em>
-        </span>
-        <span class="link-card__arrow" aria-hidden="true">↗</span>
-      </a>
-    </nav>
-
-    <!-- 关于 + 技能 -->
-    <section class="panel reveal" id="about">
-      <h2 class="panel__title">关于我</h2>
+    <!-- About -->
+    <section class="section reveal" id="about" aria-labelledby="about-title">
+      <h2 class="section__title" id="about-title">关于我</h2>
       <ul class="about">
         <li><span>网名</span>晚安（Goodnightan / GoodNight_An）</li>
         <li><span>身份</span>在学习路上慢慢爬行的萌新</li>
-        <li><span>坐标</span>上海 · UTC+8</li>
-        <li><span>兴趣</span>编程、折腾有趣的项目、看番、打游戏</li>
+        <li><span>坐标</span>上海/江苏 · UTC+8</li>
+        <li><span>兴趣</span>编程、折腾有趣的项目、打游戏</li>
       </ul>
       <blockquote class="about__quote">
         我相信「慢慢来，比较快」。每一行代码、每一篇笔记，都是在为未来的自己铺路。
       </blockquote>
     </section>
 
-    <section class="panel reveal" id="skills">
-      <h2 class="panel__title">技能点</h2>
-      <p class="panel__sub">啥都会一点，但都不精通 —— 正在慢慢变强的鼠鼠</p>
+    <!-- Skills -->
+    <section class="section reveal" id="skills" aria-labelledby="skills-title">
+      <h2 class="section__title" id="skills-title">技能点</h2>
+      <p class="section__sub">啥都会一点，但都不精通，正在慢慢变强的鼠鼠。</p>
       <div class="skills">
         <div class="skills__row">
           <span class="skills__label">开发</span>
@@ -154,9 +202,9 @@
       </div>
     </section>
 
-    <!-- 项目速览 -->
-    <section class="panel reveal" id="projects">
-      <h2 class="panel__title">项目速览</h2>
+    <!-- Projects -->
+    <section class="section reveal" id="projects" aria-labelledby="projects-title">
+      <h2 class="section__title" id="projects-title">项目速览</h2>
       <div class="projects">
         <a class="project" href="https://github.com/nulijiazaizhong/Shirone-goodnightan" target="_blank" rel="noopener">
           <div class="project__top">
@@ -179,6 +227,27 @@
           </div>
           <p>AstrBot / NapCat 服务器状态查询插件</p>
         </a>
+        <a class="project" href="https://github.com/nulijiazaizhong/astrbot_plugin_tmp_query" target="_blank" rel="noopener">
+          <div class="project__top">
+            <strong>Astrbot的TMP查询插件</strong>
+            <span class="badge badge--live">更新中</span>
+          </div>
+          <p>Astrbot的TMP查询插件 · 自建数据源和地图源</p>
+        </a>
+        <a class="project" href="https://github.com/nulijiazaizhong/ETS2-TruckersMP-API" target="_blank" rel="noopener">
+          <div class="project__top">
+            <strong>ETS2-TruckersMP-API</strong>
+            <span class="badge badge--live">更新中</span>
+          </div>
+          <p>ETS2-TruckersMP-API · Astrbot插件的数据源</p>
+        </a>
+        <a class="project" href="https://github.com/nulijiazaizhong/ETS2-map-toolkit" target="_blank" rel="noopener">
+          <div class="project__top">
+            <strong>ETS2-map-toolkit</strong>
+            <span class="badge badge--live">更新中</span>
+          </div>
+          <p>ETS2-map-toolkit · ETS2地图源</p>
+        </a>
         <a class="project" href="https://github.com/nulijiazaizhong" target="_blank" rel="noopener">
           <div class="project__top">
             <strong>Stellar Homepage</strong>
@@ -195,7 +264,7 @@
         </a>
         <a class="project" href="https://github.com/nulijiazaizhong/TruckersMP-VTC-Open-Platform-Server" target="_blank" rel="noopener">
           <div class="project__top">
-            <strong>ETS2 VTC 开源</strong>
+            <strong>ETS2 VTC 平台</strong>
             <span class="badge badge--explore">探索中</span>
           </div>
           <p>TruckersMP VTC 管理开源项目</p>
@@ -203,20 +272,39 @@
       </div>
     </section>
 
-    <!-- 页脚 -->
-    <footer class="footer reveal">
+    <!-- Final CTA -->
+    <section class="cta reveal" aria-labelledby="cta-title">
+      <h2 class="cta__title" id="cta-title">去博客坐坐</h2>
+      <p class="cta__sub">笔记、复盘和最近在折腾的东西都在那边。</p>
+      <a class="btn btn--primary" href="https://blog.goodnightan.com" target="_blank" rel="noopener">
+        阅读博客
+        <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg>
+      </a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner reveal">
+      <nav class="footer__links" aria-label="页脚">
+        <a href="./privacy.html">隐私政策</a>
+        <a href="./terms.html">使用条款</a>
+      </nav>
       <p class="footer__quote">愿你在这里，能找到一点点安静的时光。</p>
-      <p class="footer__meta">
-        © <span id="year"></span> 晚安 Goodnightan · CC BY-NC-SA 4.0
-      </p>
+      <div class="footer__meta">
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">苏ICP备2025160641号-1</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://beian.gov.cn/" target="_blank" rel="noopener">苏公网安备32120202010741号</a>
+      </div>
+      <div class="footer__meta">
+        <span>© <span id="year">2026</span> 晚安 Goodnightan</span>
+        <span aria-hidden="true">·</span>
+      </div>
       <p class="footer__thanks">
-        保持好奇，持续折腾 · 感谢
-        <a href="https://github.com/LyraVoid/Shirone" target="_blank" rel="noopener">Shirone</a>
-        与
-        <a href="https://astro.build" target="_blank" rel="noopener">Astro</a>
+        保持好奇，持续折腾
       </p>
-    </footer>
-  </div>
+    </div>
+  </footer>
 
   <script type="module" src="/src/main.jsx"></script>
 </body>
